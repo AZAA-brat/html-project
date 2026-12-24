@@ -83,6 +83,48 @@
                         </tfoot>                 
                     </table>
             </section>
+            <section>
+                <h2 style="text-align: center; font-family: 'Times New Roman', Times, serif; color: brown">Join our tours</h2>
+                <form action="/join" method="post">
+                    <p>
+                        <label for="fullname">Fullname</label><br>
+                        <input type="text" id="fullname" name="fullname" required minlength="2">
+                    </p>
+                    <p>
+                        <label for="mail">Email</label><br>
+                        <input type="email" id="mail" name="mail" required>
+                    </p>
+                    <p>
+                        <label for="phone">Phone number (+998XXXXXXXXX)</label><br>
+                        <input type="tel" id="phone" name="phone" required pattern="\+998[0-9]{9}" title="Format: ">
+                    </p>
+                    <p>
+                        <label for="people">How many people? (1-10)</label><br>
+                        <input type="number" id="people" name="people" min="1" max="10" required>
+                    </p>
+                    <p>
+                        <label for="date">Date</label><br>
+                        <input type="date" id="date" name="date" required>
+                    </p>
+                    <p>
+                        <label for="place">Place</label>
+                        <select name="place" id="place">
+                            <option value="Registan">Registan Square</option>
+                            <option value="The Gur-e-Amir">The Gur-e-Amir</option>
+                            <option value="Shah-i-Zinda">Shah-i-Zinda</option>
+                            <option value="Bibi-Khanym Mosque">Bibi-Khanym Mosque</option>
+                            <option value="Ulugh-beg Observatory">Ulugh-beg Observatory</option>
+                            <option value="Siyob Bazaar">Siyob Bazaar</option>
+                        </select></p>
+                    <p>Guide language:<br></p> 
+                        <label><input type="radio" name="lang" value="uz" checked>Uzbek</label>
+                        <label><input type="radio" name="lang" value="en">English</label>
+                        <label><input type="radio" name="lang" value="ru">Russian</label>
+                    <p><label><input type="checkbox" name="lunch" value="yes">Include lunch</label></p>
+                    <p><label for="msg">Special requests</label><br><textarea id="msg" name="msg" rows="3" cols="40"></textarea></p>
+                    <button type="submit">Send</button><button type="reset">Reset</button>
+                </form>
+            </section>
         </main>
         <footer id="Contact">
             <p>&copy; Samarkand Guide 2026. Email: ikramovazizFSD@gmail.com</p>
